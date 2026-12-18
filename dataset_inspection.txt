@@ -1,0 +1,32 @@
+DATASET INSPECTION
+
+First Five Rows:
+   Study_Hours  Attendance Department  Marks
+0            2        65.0         IT     55
+1            4        80.0        CSE     72
+2            5         NaN         IT     88
+3            1        55.0        ECE     45
+4            6        95.0        CSE     92
+
+Dataset Shape:
+(8, 4)
+
+Description:
+       Study_Hours  Attendance      Marks
+count         8.00    7.000000   8.000000
+mean          4.00   78.571429  74.250000
+std           2.00   15.349888  17.974188
+min           1.00   55.000000  45.000000
+25%           2.75   70.000000  64.750000
+50%           4.00   80.000000  75.000000
+75%           5.25   88.500000  89.000000
+max           7.00   98.000000  96.000000
+
+Missing Values:
+Study_Hours    0
+Attendance     1
+Department     0
+Marks          0
+
+Duplicate Rows:
+0
